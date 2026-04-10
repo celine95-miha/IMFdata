@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+sdmx1
+openpyxl
+lxml
+requests
